@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>NovaGadgets — Smart Tech Store</title>
+    <meta
+      name="description"
+      content="Shop premium gadgets: earbuds, smartwatches, power banks, and accessories. Fast delivery, secure checkout, warranty."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- Top bar -->
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <span>Free shipping on orders over $50</span>
+        <span class="topbar__right">Support: support@novagadgets.com</span>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="top">
+      <div class="container header__inner">
+        <a class="brand" href="#top" aria-label="NovaGadgets home">
+          <span class="brand__mark">NG</span>
+          <span class="brand__name">NovaGadgets</span>
+        </a>
+
+        <nav class="nav" id="nav">
+          <a href="#categories">Categories</a>
+          <a href="#featured">Featured</a>
+          <a href="#why">Why us</a>
+          <a href="#testimonials">Reviews</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header__actions">
+          <button class="iconbtn" id="themeBtn" aria-label="Toggle theme">
+            ☾
+          </button>
+          <button class="iconbtn" id="cartBtn" aria-label="Open cart">
+            🛒 <span class="badge" id="cartCount">0</span>
+          </button>
+          <button class="hamburger" id="menuBtn" aria-label="Open menu">
+            ☰
+          </button>
+        </div>
+      </div>
+
+      <div class="mobileNav" id="mobileNav" aria-hidden="true">
+        <a href="#categories">Categories</a>
+        <a href="#featured">Featured</a>
+        <a href="#why">Why us</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="pill">Premium tech • Fast delivery • 12-month warranty</p>
+          <h1>Upgrade your everyday with smart gadgets that just work.</h1>
+          <p class="muted">
+            Curated gadgets for productivity, lifestyle, and travel—tested for
+            quality, backed by support.
+          </p>
+          <div class="hero__cta">
+            <a class="btn" href="#featured">Shop Featured</a>
+            <a class="btn btn--ghost" href="#categories">Browse Categories</a>
+          </div>
+
+          <div class="hero__stats" aria-label="Store highlights">
+            <div class="stat">
+              <div class="stat__num">4.8★</div>
+              <div class="stat__txt">Avg rating</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">48h</div>
+              <div class="stat__txt">Dispatch</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">12mo</div>
+              <div class="stat__txt">Warranty</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <div class="hero__visual">
+            <div class="glow"></div>
+            <div class="device device--phone"></div>
+            <div class="device device--watch"></div>
+            <div class="device device--buds"></div>
+          </div>
+
+          <div class="hero__mini">
+            <div class="mini">
+              <span class="mini__icon">⚡</span>
+              <div>
+                <strong>Fast Charging</strong>
+                <div class="muted">USB-C PD ready</div>
+              </div>
+            </div>
+            <div class="mini">
+              <span class="mini__icon">🛡️</span>
+              <div>
+                <strong>Secure Checkout</strong>
+                <div class="muted">Encrypted payments</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section__head">
+          <h2>Shop by category</h2>
+          <p class="muted">Find your next upgrade in seconds.</p>
+        </div>
+
+        <div class="grid cats">
+          <button
+            class="card cat"
+            data-filter="Audio"
+            aria-label="Filter Audio"
+          >
+            <div class="cat__icon">🎧</div>
+            <div class="cat__title">Audio</div>
+            <div class="muted">Earbuds, speakers</div>
+          </button>
+
+          <button
+            class="card cat"
+            data-filter="Wearables"
+            aria-label="Filter Wearables"
+          >
+            <div class="cat__icon">⌚</div>
+            <div class="cat__title">Wearables</div>
+            <div class="muted">Watches, bands</div>
+          </button>
+
+          <button
+            class="card cat"
+            data-filter="Power"
+            aria-label="Filter Power"
+          >
+            <div class="cat__icon">🔋</div>
+            <div class="cat__title">Power</div>
+            <div class="muted">Banks, chargers</div>
+          </button>
+
+          <button
+            class="card cat"
+            data-filter="Accessories"
+            aria-label="Filter Accessories"
+          >
+            <div class="cat__icon">🧩</div>
+            <div class="cat__title">Accessories</div>
+            <div class="muted">Hubs, cases</div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured + tools -->
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <h2>Featured products</h2>
+            <p class="muted">Popular picks this week.</p>
+          </div>
+
+          <div class="tools">
+            <label class="input">
+              <span class="input__icon">🔎</span>
+              <input
+                id="searchInput"
+                type="search"
+                placeholder="Search products…"
+              />
+            </label>
+
+            <select
+              class="select"
+              id="categorySelect"
+              aria-label="Category filter"
+            >
+              <option value="All">All</option>
+              <option value="Audio">Audio</option>
+              <option value="Wearables">Wearables</option>
+              <option value="Power">Power</option>
+              <option value="Accessories">Accessories</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid products" id="productGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Why -->
+    <section class="section alt" id="why">
+      <div class="container">
+        <div class="section__head">
+          <h2>Why NovaGadgets?</h2>
+          <p class="muted">
+            Quality products + a shopping experience that feels premium.
+          </p>
+        </div>
+
+        <div class="grid why">
+          <div class="card why__item">
+            <div class="why__icon">✅</div>
+            <h3>Curated quality</h3>
+            <p class="muted">
+              We stock only dependable gadgets with real-world testing.
+            </p>
+          </div>
+
+          <div class="card why__item">
+            <div class="why__icon">🚚</div>
+            <h3>Fast delivery</h3>
+            <p class="muted">Quick dispatch and tracking—no guessing.</p>
+          </div>
+
+          <div class="card why__item">
+            <div class="why__icon">💬</div>
+            <h3>Helpful support</h3>
+            <p class="muted">Get answers fast from real humans.</p>
+          </div>
+
+          <div class="card why__item">
+            <div class="why__icon">🧾</div>
+            <h3>Easy returns</h3>
+            <p class="muted">Simple return policy with clear steps.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section__head">
+          <h2>What customers say</h2>
+          <p class="muted">Real feedback from happy buyers.</p>
+        </div>
+
+        <div class="grid testimonials">
+          <figure class="card quote">
+            <blockquote>
+              “The earbuds are insane for the price—battery lasts forever.”
+            </blockquote>
+            <figcaption>— Amina K.</figcaption>
+          </figure>
+
+          <figure class="card quote">
+            <blockquote>
+              “Fast shipping and the power bank feels premium. Will buy again.”
+            </blockquote>
+            <figcaption>— Daniel O.</figcaption>
+          </figure>
+
+          <figure class="card quote">
+            <blockquote>
+              “Support helped me set up my smartwatch in 5 minutes.”
+            </blockquote>
+            <figcaption>— Chidera I.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section cta">
+      <div class="container cta__inner">
+        <div>
+          <h2>Get deals, drops, and tech tips.</h2>
+          <p class="muted">
+            Join our newsletter for new arrivals + exclusive discounts.
+          </p>
+        </div>
+
+        <form class="cta__form" id="newsletterForm">
+          <input
+            class="textfield"
+            type="email"
+            id="newsletterEmail"
+            placeholder="Enter your email"
+            required
+          />
+          <button class="btn" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section__head">
+          <h2>Contact</h2>
+          <p class="muted">Questions or bulk orders? Send a message.</p>
+        </div>
+
+        <div class="grid contact">
+          <form class="card form" id="contactForm">
+            <div class="form__row">
+              <label>
+                <span>Name</span>
+                <input class="textfield" type="text" id="name" required />
+              </label>
+              <label>
+                <span>Email</span>
+                <input class="textfield" type="email" id="email" required />
+              </label>
+            </div>
+
+            <label>
+              <span>Message</span>
+              <textarea
+                class="textfield"
+                id="message"
+                rows="5"
+                required
+              ></textarea>
+            </label>
+
+            <button class="btn" type="submit">Send message</button>
+            <p class="muted tiny" id="contactNote"></p>
+          </form>
+
+          <div class="card contact__info">
+            <h3>Store info</h3>
+            <p class="muted">
+              <strong>Email:</strong> support@novagadgets.com<br />
+              <strong>Hours:</strong> Mon–Sat, 9am–6pm
+            </p>
+            <div class="divider"></div>
+            <h3>Location</h3>
+            <p class="muted">San Francisco, CA (Online store)</p>
+            <div class="mapfake" aria-label="Map placeholder">
+              <span>Map placeholder</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>
+          <div class="brand brand--footer">
+            <span class="brand__mark">NG</span>
+            <span class="brand__name">NovaGadgets</span>
+          </div>
+          <p class="muted">
+            Premium gadgets, simple shopping. © <span id="year"></span>
+          </p>
+        </div>
+
+        <div class="footer__links">
+          <a href="#featured">Shop</a>
+          <a href="#why">Warranty</a>
+          <a href="#contact">Support</a>
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div
+      class="modal"
+      id="productModal"
+      aria-hidden="true"
+      role="dialog"
+      aria-label="Product details"
+    >
+      <div class="modal__backdrop" data-close="modal"></div>
+      <div class="modal__panel" role="document">
+        <button
+          class="iconbtn modal__close"
+          data-close="modal"
+          aria-label="Close"
+        >
+          ✕
+        </button>
+        <div class="modal__content" id="modalContent"></div>
+      </div>
+    </div>
+
+    <!-- Cart Drawer -->
+    <aside
+      class="drawer"
+      id="cartDrawer"
+      aria-hidden="true"
+      aria-label="Shopping cart"
+    >
+      <div class="drawer__backdrop" data-close="cart"></div>
+      <div class="drawer__panel">
+        <div class="drawer__head">
+          <h3>Your cart</h3>
+          <button class="iconbtn" data-close="cart" aria-label="Close cart">
+            ✕
+          </button>
+        </div>
+
+        <div class="drawer__body" id="cartItems"></div>
+
+        <div class="drawer__foot">
+          <div class="row">
+            <span class="muted">Subtotal</span>
+            <strong id="cartSubtotal">$0.00</strong>
+          </div>
+          <button class="btn btn--full" id="checkoutBtn">Checkout</button>
+          <p class="tiny muted">Demo checkout (no payment).</p>
+        </div>
+      </div>
+    </aside>
+
+    <script src="app.js"></script>
+  </body>
+</html>
